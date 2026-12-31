@@ -1,0 +1,254 @@
+{
+  "url": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+  "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+  "bytes": 150828752,
+  "retrieved_utc": null,
+  "counts": {
+    "rows": 284807,
+    "positives": 492,
+    "train_rows": 144786,
+    "train_positives": 281,
+    "test_rows": 140021,
+    "test_positives": 211
+  },
+  "run_id": "79280bcc616749ffae920937b4f2097b",
+  "mode": "isolated_replay",
+  "parent_run_ids": [
+    "cff8cedc56004b4fb6810557368dd499"
+  ],
+  "parent_manifest_sha256": "32f97c697f5c4f628f3960b18df7b8d08b8ee5374a9cdd2565e1de4dc3fb3487",
+  "created_utc": "2026-12-30T07:02:20.953586+00:00",
+  "python": "3.12.16",
+  "machine": "arm64",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "code_sha256": {
+    "replay.py": "e3f8a0fbde33c96e1e539c7232bdce7569ad5c935863955d54007e920d3c9e80",
+    "experiment.py": "96961df5227abc1bd96f91527a12dafcb8a4fb0105d9aa4ed23c99b1f31a2e9e",
+    "audit.py": "89c3cdcb72af91c1a3c22179812a0c7e6974e78b6e32fea950ec54b11925b571",
+    "provenance.py": "08d179ec1ec8362590b3df9e3028627ea2f2e32ca281b099339c4d5901ef93a9",
+    "requirements.lock": "038e1c8d13f6c77ad2ec823a22552151ad228b8e93f0f4ad530988c0bef9ba44"
+  },
+  "config": {
+    "variant": "Original",
+    "features": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "Amount"
+    ],
+    "seed": 42,
+    "delay": 1,
+    "split": 86400,
+    "hour_seconds": 3600,
+    "policies": [
+      "Risk",
+      "Random audit",
+      "Disagreement"
+    ],
+    "budgets": [
+      10,
+      25,
+      50
+    ],
+    "ridge": 100
+  },
+  "disjoint_complete": true,
+  "matched_reference_rows": 216,
+  "windows": [
+    {
+      "hour": 0,
+      "start": 86400,
+      "end_exclusive": 90000,
+      "rows": 3732,
+      "positives": 4
+    },
+    {
+      "hour": 1,
+      "start": 90000,
+      "end_exclusive": 93600,
+      "rows": 2003,
+      "positives": 8
+    },
+    {
+      "hour": 2,
+      "start": 93600,
+      "end_exclusive": 97200,
+      "rows": 1752,
+      "positives": 36
+    },
+    {
+      "hour": 3,
+      "start": 97200,
+      "end_exclusive": 100800,
+      "rows": 1671,
+      "positives": 4
+    },
+    {
+      "hour": 4,
+      "start": 100800,
+      "end_exclusive": 104400,
+      "rows": 1127,
+      "positives": 17
+    },
+    {
+      "hour": 5,
+      "start": 104400,
+      "end_exclusive": 108000,
+      "rows": 1309,
+      "positives": 0
+    },
+    {
+      "hour": 6,
+      "start": 108000,
+      "end_exclusive": 111600,
+      "rows": 2270,
+      "positives": 6
+    },
+    {
+      "hour": 7,
+      "start": 111600,
+      "end_exclusive": 115200,
+      "rows": 3875,
+      "positives": 0
+    },
+    {
+      "hour": 8,
+      "start": 115200,
+      "end_exclusive": 118800,
+      "rows": 5097,
+      "positives": 4
+    },
+    {
+      "hour": 9,
+      "start": 118800,
+      "end_exclusive": 122400,
+      "rows": 7960,
+      "positives": 1
+    },
+    {
+      "hour": 10,
+      "start": 122400,
+      "end_exclusive": 126000,
+      "rows": 8310,
+      "positives": 6
+    },
+    {
+      "hour": 11,
+      "start": 126000,
+      "end_exclusive": 129600,
+      "rows": 8339,
+      "positives": 10
+    },
+    {
+      "hour": 12,
+      "start": 129600,
+      "end_exclusive": 133200,
+      "rows": 7688,
+      "positives": 8
+    },
+    {
+      "hour": 13,
+      "start": 133200,
+      "end_exclusive": 136800,
+      "rows": 7780,
+      "positives": 8
+    },
+    {
+      "hour": 14,
+      "start": 136800,
+      "end_exclusive": 140400,
+      "rows": 8541,
+      "positives": 10
+    },
+    {
+      "hour": 15,
+      "start": 140400,
+      "end_exclusive": 144000,
+      "rows": 8625,
+      "positives": 12
+    },
+    {
+      "hour": 16,
+      "start": 144000,
+      "end_exclusive": 147600,
+      "rows": 8667,
+      "positives": 8
+    },
+    {
+      "hour": 17,
+      "start": 147600,
+      "end_exclusive": 151200,
+      "rows": 8284,
+      "positives": 17
+    },
+    {
+      "hour": 18,
+      "start": 151200,
+      "end_exclusive": 154800,
+      "rows": 8432,
+      "positives": 18
+    },
+    {
+      "hour": 19,
+      "start": 154800,
+      "end_exclusive": 158400,
+      "rows": 7655,
+      "positives": 12
+    },
+    {
+      "hour": 20,
+      "start": 158400,
+      "end_exclusive": 162000,
+      "rows": 7776,
+      "positives": 10
+    },
+    {
+      "hour": 21,
+      "start": 162000,
+      "end_exclusive": 165600,
+      "rows": 7808,
+      "positives": 2
+    },
+    {
+      "hour": 22,
+      "start": 165600,
+      "end_exclusive": 169200,
+      "rows": 6464,
+      "positives": 6
+    },
+    {
+      "hour": 23,
+      "start": 169200,
+      "end_exclusive": 172800,
+      "rows": 4856,
+      "positives": 4
+    }
+  ],
+  "hourly_sha256": "756a2ed11e540cb308cec87f72a2ffed37550503299718d2ebe362ec0ddedbdf"
+}

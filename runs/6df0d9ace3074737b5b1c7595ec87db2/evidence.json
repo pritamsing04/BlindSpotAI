@@ -1,0 +1,162 @@
+{
+  "primary": {
+    "run_id": "b520fe7967dc430baad4430907b7bece",
+    "comparison_id": "Original-k50-d1-fixed-vs-risk",
+    "variant": "Original",
+    "K": 50,
+    "delay": 1,
+    "policy": "fixed",
+    "baseline": "risk",
+    "result_id": "b520fe7967dc430baad4430907b7bece-k50-d1-fixed",
+    "baseline_id": "b520fe7967dc430baad4430907b7bece-k50-d1-risk",
+    "available": 140021,
+    "positives": 211,
+    "reviews": 1200,
+    "hits": 180,
+    "baseline_hits": 177,
+    "added": 3,
+    "displaced": 0,
+    "net": 3,
+    "wins": 3,
+    "ties": 21,
+    "losses": 0,
+    "block_0": 1,
+    "omit_0": 2,
+    "block_1": 0,
+    "omit_1": 3,
+    "block_2": 0,
+    "omit_2": 3,
+    "block_3": 2,
+    "omit_3": 1,
+    "source": {
+      "run_id": "b520fe7967dc430baad4430907b7bece",
+      "table": "hourly.csv",
+      "key": {
+        "result_id": "b520fe7967dc430baad4430907b7bece-k50-d1-fixed"
+      },
+      "hours": [
+        0,
+        23
+      ]
+    },
+    "stability_source": {
+      "run_id": "e2b704721e994a49851e665727ddb57b",
+      "table": "stability.csv",
+      "key": {
+        "comparison_id": "Original-k50-d1-fixed-vs-risk"
+      }
+    }
+  },
+  "frozen": {
+    "run_id": "c77c25e4806e4e3da3b8b37cf8c8d6d2",
+    "comparison_id": "Frozen-k50-d24-fixed-vs-risk",
+    "variant": "Frozen",
+    "K": 50,
+    "delay": 24,
+    "policy": "fixed",
+    "baseline": "risk",
+    "result_id": "c77c25e4806e4e3da3b8b37cf8c8d6d2-k50-d24-Frozen-fixed",
+    "baseline_id": "c77c25e4806e4e3da3b8b37cf8c8d6d2-k50-d24-Frozen-risk",
+    "available": 140021,
+    "positives": 211,
+    "reviews": 1200,
+    "hits": 180,
+    "baseline_hits": 177,
+    "added": 3,
+    "displaced": 0,
+    "net": 3,
+    "wins": 3,
+    "ties": 21,
+    "losses": 0,
+    "block_0": 1,
+    "omit_0": 2,
+    "block_1": 0,
+    "omit_1": 3,
+    "block_2": 0,
+    "omit_2": 3,
+    "block_3": 2,
+    "omit_3": 1,
+    "source": {
+      "run_id": "c77c25e4806e4e3da3b8b37cf8c8d6d2",
+      "table": "hourly.csv",
+      "key": {
+        "variant": "Frozen",
+        "budget": 50,
+        "policy": "Disagreement"
+      },
+      "hours": [
+        0,
+        23
+      ]
+    },
+    "stability_source": {
+      "run_id": "e2b704721e994a49851e665727ddb57b",
+      "table": "stability.csv",
+      "key": {
+        "comparison_id": "Frozen-k50-d24-fixed-vs-risk"
+      }
+    }
+  },
+  "frozen_status": "verified",
+  "feature_contributions": "Unavailable. No aggregate explainer output in the verified inputs.",
+  "distinct": {
+    "run_id": "c77c25e4806e4e3da3b8b37cf8c8d6d2",
+    "comparison_id": "Distinct-k50-d1-fixed-vs-risk",
+    "variant": "Distinct",
+    "K": 50,
+    "delay": 1,
+    "policy": "fixed",
+    "baseline": "risk",
+    "result_id": "c77c25e4806e4e3da3b8b37cf8c8d6d2-k50-d1-Distinct-fixed",
+    "baseline_id": "c77c25e4806e4e3da3b8b37cf8c8d6d2-k50-d1-Distinct-risk",
+    "available": 139490,
+    "positives": 201,
+    "reviews": 1200,
+    "hits": 169,
+    "baseline_hits": 167,
+    "added": 2,
+    "displaced": 0,
+    "net": 2,
+    "wins": 2,
+    "ties": 22,
+    "losses": 0,
+    "block_0": 0,
+    "omit_0": 2,
+    "block_1": 0,
+    "omit_1": 2,
+    "block_2": 0,
+    "omit_2": 2,
+    "block_3": 2,
+    "omit_3": 0,
+    "source": {
+      "run_id": "c77c25e4806e4e3da3b8b37cf8c8d6d2",
+      "table": "hourly.csv",
+      "key": {
+        "variant": "Distinct",
+        "budget": 50,
+        "policy": "Disagreement"
+      },
+      "hours": [
+        0,
+        23
+      ]
+    },
+    "stability_source": {
+      "run_id": "e2b704721e994a49851e665727ddb57b",
+      "table": "stability.csv",
+      "key": {
+        "comparison_id": "Distinct-k50-d1-fixed-vs-risk"
+      }
+    }
+  },
+  "memo_run_id": "6df0d9ace3074737b5b1c7595ec87db2",
+  "selection": {
+    "sentence_id": "win_direct",
+    "evidence_keys": [
+      "primary.hits",
+      "primary.baseline_hits",
+      "primary.net"
+    ]
+  },
+  "generation": "template"
+}

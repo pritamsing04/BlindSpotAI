@@ -1,0 +1,48 @@
+{
+  "url": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+  "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+  "bytes": 150828752,
+  "retrieved_utc": null,
+  "counts": {
+    "rows": 284807,
+    "positives": 492,
+    "train_rows": 144786,
+    "train_positives": 281,
+    "test_rows": 140021,
+    "test_positives": 211
+  },
+  "run_id": "bcb74c0dff4b4180885b6655addd15ba",
+  "parent_run_ids": [],
+  "mode": "replay",
+  "offline": true,
+  "created_utc": "2026-12-30T06:55:55.588785+00:00",
+  "code_and_reference_sha256": {
+    "experiment.py": "96961df5227abc1bd96f91527a12dafcb8a4fb0105d9aa4ed23c99b1f31a2e9e",
+    "provenance.py": "08d179ec1ec8362590b3df9e3028627ea2f2e32ca281b099339c4d5901ef93a9",
+    "dashboard.py": "b94424543a17af19c663256cc0b70416de5fceee9e8f71f618b813c731ca74f0",
+    "report.template": "a1838639807e95d958e7b8c75f0a904e5cb7750ae3edbb200d08b39a9d11247e",
+    "requirements.lock": "038e1c8d13f6c77ad2ec823a22552151ad228b8e93f0f4ad530988c0bef9ba44",
+    "results/audit.csv": "8fafc49495f1ea4ece702ed3190c00831ba869cc5c7563180a6ffb5d5e060078",
+    "results/hourly.csv": "fec13b55b875ccb213fcc5ea9d586c26425c1243e2366da62d5757a956ed86d1",
+    "results/summary.csv": "d26a1b1e6dbbb28cb2e8590a5401cb5ca32430065520b9b98e9d4e586b5ce3b4"
+  },
+  "python": "3.12.16",
+  "machine": "arm64",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "config": {
+    "seed": 42,
+    "budgets": [
+      10,
+      25,
+      50
+    ],
+    "ridge": 100,
+    "split": 86400,
+    "delay_hours": {
+      "Original": 1,
+      "Distinct": 1,
+      "Frozen": 24
+    }
+  }
+}

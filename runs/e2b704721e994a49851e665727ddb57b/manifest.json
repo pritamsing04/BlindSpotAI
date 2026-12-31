@@ -1,0 +1,109 @@
+{
+  "url": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+  "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+  "bytes": 150828752,
+  "retrieved_utc": null,
+  "counts": {
+    "rows": 284807,
+    "positives": 492,
+    "train_rows": 144786,
+    "train_positives": 281,
+    "test_rows": 140021,
+    "test_positives": 211
+  },
+  "run_id": "e2b704721e994a49851e665727ddb57b",
+  "created_utc": "2026-12-30T14:58:06.804227+00:00",
+  "parent_run_ids": [
+    "b520fe7967dc430baad4430907b7bece",
+    "c77c25e4806e4e3da3b8b37cf8c8d6d2"
+  ],
+  "parent_hashes": {
+    "b520fe7967dc430baad4430907b7bece": "1574368b1143c3cf0f67435881aaaefc0b60efdc3f07ae5563f496ffc45bd411",
+    "c77c25e4806e4e3da3b8b37cf8c8d6d2": "49d324a08c3851106379c29ad20d6c46af85e87421e42e7e29e7ba24bc616587"
+  },
+  "python": "3.12.16",
+  "machine": "arm64",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "plan": {
+    "primary": "Original-k50-d1-fixed-vs-risk",
+    "primary_reason": "Recheck the previously observed fixed-reserve advantage at the largest reference capacity.",
+    "status": "exploratory, day two previously examined",
+    "secondary": [
+      "other capacities and delays",
+      "adaptive vs risk, fixed and probe_only",
+      "frozen model controls",
+      "exact distinct and frozen reference",
+      "random reserve vs risk"
+    ],
+    "blocks": [
+      [
+        0,
+        6
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        12,
+        18
+      ],
+      [
+        18,
+        24
+      ]
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "reserve_fraction": "0.1",
+    "sparse_rule": "Fewer than two positive blocks or any nonpositive omission total calls for more data. Require positive net in both sensitivity variants before a prospective trial."
+  },
+  "code_sha256": {
+    "stability.py": "7167b903ad50f634f526151bb64a6f3a5baff1c8176b80592aa894ec018e1628",
+    "stability_plan.json": "e389d6931e39a7d5791e47e3bb4f6d6db6a287aa5b10a48038bc60acd176c18b",
+    "adaptive.py": "7163db9bac4bd7aa3e5b437e0cebfd4d3fedd64c2bafba1bb1173c4bb2520131",
+    "fixed_budget.py": "f3abeb23734980c4a0c86086882b6c3801e164a64ae643d53c7a40a688c8d2fd",
+    "replay.py": "e3f8a0fbde33c96e1e539c7232bdce7569ad5c935863955d54007e920d3c9e80",
+    "experiment.py": "96961df5227abc1bd96f91527a12dafcb8a4fb0105d9aa4ed23c99b1f31a2e9e",
+    "provenance.py": "08d179ec1ec8362590b3df9e3028627ea2f2e32ca281b099339c4d5901ef93a9",
+    "requirements.lock": "038e1c8d13f6c77ad2ec823a22552151ad228b8e93f0f4ad530988c0bef9ba44"
+  },
+  "outputs": {
+    "paired_hours.csv": "4c97d65a788994e04d1ed33f4026fe6460143f3cdaf3b54f795187177d29dad2",
+    "policy_spread.csv": "32434a44ecb9026a6f567c6f8e1d89476637140138b172114b8065e9c9118515",
+    "seed_totals.csv": "4178b5a2ca088aa9d058cceb4b65bccd8164642652ea18f1081df292f4ed156c",
+    "feedback.csv": "0a89089dc7dd7b3c43592501986a6c324cb9b78b283a5c738f55ce4d70087ce6",
+    "stability.csv": "80004dbfcfe3192a186e48ef29ccd55362e12a66887e9217ad9ea6c6842a156e"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "expected": {
+    "rows": 284807,
+    "positives": 492,
+    "train_rows": 144786,
+    "train_positives": 281,
+    "test_rows": 140021,
+    "test_positives": 211
+  },
+  "observed": {
+    "rows": 284807,
+    "positives": 492,
+    "train_rows": 144786,
+    "train_positives": 281,
+    "test_rows": 140021,
+    "test_positives": 211
+  },
+  "tables": {
+    "summary.csv": {
+      "rows": 27,
+      "matches": true
+    },
+    "hourly.csv": {
+      "rows": 648,
+      "matches": true
+    },
+    "audit.csv": {
+      "rows": 8,
+      "matches": true
+    }
+  }
+}

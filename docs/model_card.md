@@ -1,0 +1,9 @@
+# Model card · hourly fraud triage
+
+**Intended use** — Rank a closed hour of historical transactions for human review at fixed capacity. No live blocking, identity inference or calibrated loss estimates.
+
+**Training and evaluation** — The [split manifest](../runs/79280bcc616749ffae920937b4f2097b/split_manifest.json) defines elapsed-day windows. Assume full first-day labels. Fit transforms on each expanding training window. Choose candidates by frauds captured at the validation budget with deterministic grid order. See [grid](../grid_v1.json), [fold metrics](../runs/1a90e3b608b64c80a81db6665c708f75/fold_metrics.csv) and [frozen choice](../runs/1a90e3b608b64c80a81db6665c708f75/chosen_model.json). Time determines order. Row positions resolve ties and match reviews.
+
+**Ranking** — Reference risk uses ridge scores with squared terms. Disagreement reserves a fraction of slots for the linear ranker. The logistic comparator keeps its day-one fit. Adaptive exploration uses released challenger-exclusive outcomes and periodic probes. Its evidence is selective. See [decision rules](../runs/b520fe7967dc430baad4430907b7bece/decision_config.json).
+
+**Limitations** — [Benchmarks](../README.md) come from one previously examined evaluation day. The [primary stability row](../runs/e2b704721e994a49851e665727ddb57b/stability.csv) shows three winning hours and 21 ties. Omitting successive six-hour scoring blocks leaves gains of 2, 3, 3 and 1. Earlier decisions stay fixed. Frozen scores retain the gain, so feedback gets no credit for it. Correlated transactions, optimistic labels and unknown review effort limit generalization. Anonymization prevents demographic fairness or customer-level analysis. Actual recoveries are unknown. Retain risk as the comparator and collect independent periods before a prospective test.

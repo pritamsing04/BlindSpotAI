@@ -1,0 +1,158 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'">
+<title>BlindSpot AI · Review lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f4;color:#132f36;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:#102f35;color:white}
+main,.bar{max-width:1200px;margin:auto;padding:0 28px}.bar,.flex,.controls,.key{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.bar,.flex{justify-content:space-between}.bar{min-height:68px}.brand{font-size:19px;font-weight:730;letter-spacing:-.6px;display:flex;gap:10px;align-items:center}.brand svg{width:32px;height:32px}.bar small{color:#b9e7d8}
+main{padding-bottom:50px}h1{font-size:clamp(28px,3.1vw,42px);line-height:1.12;letter-spacing:-.045em;margin:6px 0 10px;max-width:900px}h2,h3,p{margin:0}h2{font-size:19px;letter-spacing:-.4px;line-height:1.3}h3{font-size:15px}p,small{color:#49636a}small,.tag,label{font-size:13px}.tag{letter-spacing:1.5px;text-transform:uppercase;font-weight:750;color:#006c60}.hero{padding:30px 0 22px}
+button,select{font:inherit;border:1px solid #b7c8c7;border-radius:8px;background:white;color:#143740;cursor:pointer;padding:10px 12px;min-height:44px;max-width:100%}button{background:#0d6259;color:white;border-color:#0d6259;font-weight:620;font-size:14px}button:hover{background:#084942}button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,div:focus-visible{outline:3px solid #bd5b13;outline-offset:3px}
+.controls{align-items:end;gap:12px;margin-bottom:18px}label{font-weight:650;min-width:0}select{display:block;margin-top:5px;width:100%;font-size:14px;font-weight:500}label:first-child{flex:1.1}label:nth-child(2){flex:1.4}label:nth-child(3){flex:.85}label:nth-child(4){flex:1.15}
+section,article,details{background:white;border:1px solid #dce4e0;border-radius:14px;padding:22px;min-width:0}
+.metrics{background:#12383c;color:white;display:grid;grid-template-columns:1.25fr 1.25fr 1fr 1fr 1fr;border:0;gap:10px;padding:22px 24px}.metrics small{color:#c3dad8;display:block}.metrics strong{font-size:34px;line-height:1.25;letter-spacing:-1px}.metrics span{font-size:15px;color:#b8d6d4}.metric{border-left:1px solid #386065;padding-left:20px}.metric:first-child{border:none;padding:0}.positive{color:#8ce4c7}.negative{color:#ffbb97}
+#context{margin:12px 0 19px;font-size:14px}.grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;margin-bottom:16px}.half{grid-template-columns:repeat(2,minmax(0,1fr))}.key{font-size:13px;gap:16px;margin:14px 0}.key b:before{content:'';display:inline-block;width:21px;border-top:3px solid #007668;vertical-align:middle;margin-right:7px}.key b:last-child:before{border-top:3px dashed #844a23}
+#curve svg{display:block;width:100%;height:auto;overflow:visible}#curve{min-height:120px}#endpoint{font-size:14px;color:#24535a;margin-top:8px}
+table{border-collapse:collapse;font-size:14px;width:100%}td,th{padding:10px 6px;text-align:right;border-bottom:1px solid #e5ebe8}th{font-weight:650}td:first-child,th:first-child{text-align:left}caption{text-align:left;color:#49636a;margin:8px 0;font-size:13px}.chosen{background:#e2f4ec;color:#04584c}article p,section p{margin-top:10px}#finding{color:#12383c;font-weight:650;padding:14px 0;border-top:1px solid #dce4e0;margin-top:16px}.scroll{overflow:auto}.scroll table{min-width:635px}.hours,details{margin-bottom:16px}summary{cursor:pointer;font-size:16px;font-weight:660}.note{background:#fff9ed;border-color:#ecdfc3}.note .tag{color:#834b13}.note label{display:block;margin-top:13px}#memo{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:14px;color:#324f55}footer{font-size:12px;color:#49636a;overflow-wrap:anywhere}
+[hidden]{display:none!important}@media(max-width:900px){.grid{grid-template-columns:1fr}.controls label{flex:1 1 42%}.metrics{grid-template-columns:repeat(6,1fr)}.metric{grid-column:span 2;padding-left:0;border:0}.metric:nth-child(-n+2){grid-column:span 3}}
+@media(max-width:550px){main,.bar{padding-left:14px;padding-right:14px}.bar{min-height:58px}.bar small{font-size:11px}.hero{padding:21px 0 16px}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.controls label:first-child,.controls label:nth-child(2){grid-column:span 2}.metrics,section,article,details{padding:15px}.metrics strong{font-size:27px}.metrics span{font-size:12px}.metrics small{font-size:12px}.metrics{gap:14px 6px}.key{gap:10px;font-size:12px}td,th{padding:9px 4px;font-size:13px}select{padding:8px}h2{font-size:18px}.grid{gap:12px}#curve{margin-top:18px}}
+</style></head>
+<body><header><div class="bar"><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="#7aded0" stroke-width="3" stroke-dasharray="65 17" transform="rotate(-28 16 16)"/><circle cx="16" cy="16" r="5" fill="#fff"/><circle cx="25" cy="6" r="3" fill="#ffa875"/></svg>BlindSpot AI</div><small>Offline · Review lab</small></div></header>
+<main><div class="hero"><div class="tag">Fraud investigation / Replay</div>
+<h1>How many fraud cases change at equal capacity?</h1>
+<p>Historical fraud labels · Simulated review queues · One previously examined evaluation day</p></div>
+<div id="empty" role="alert" hidden>Evidence unavailable. No valid comparisons to display.</div>
+<div id="app" hidden>
+<div class="controls">
+<label>Run<select id="run" autocomplete="off"><option value="ref">Reference replay</option><option value="exp">Experimental runs</option></select></label>
+<label>Comparison<select id="group"></select></label>
+<label>Reviews / hour<select id="budget" autocomplete="off"><option>10</option><option>25</option><option selected>50</option></select></label>
+<label>Feedback delay<select id="delay"></select></label>
+<button id="download" type="button">↓ Export hourly CSV</button></div>
+<section class="metrics" aria-label="Compared catches" id="metrics"></section>
+<p id="context" aria-live="polite"></p>
+<div class="grid">
+<article><h2>Cumulative fraud catches</h2><div class="key"><b id="legend"></b><b>Risk ranking</b></div>
+<div id="curve"></div><p id="endpoint"></p></article>
+<article><h2>Capacity trade-off</h2><table><caption>Frauds caught by hourly review limit</caption><thead><tr><th scope="col">Limit</th><th scope="col">Risk</th><th scope="col">Challenger</th><th scope="col">Net</th></tr></thead><tbody id="trade"></tbody></table>
+<p id="finding"></p><p id="rule"></p></article></div>
+<details class="hours"><summary>Hourly evidence and chart data</summary><div class="scroll" tabindex="0" role="region" aria-label="Scrollable hourly data"><table><caption>Hour 0 starts 24 hours after the first record. Both queues use the same review count.</caption><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div></details>
+<div class="grid half"><article><h2>Does one period drive the result?</h2><p id="sensitivity"></p>
+<table><caption>Net catches after leaving out six hours at a time</caption><thead><tr><th scope="col">Hours omitted</th><th scope="col">Net remaining</th></tr></thead><tbody id="blocks"></tbody></table>
+<p>Review decisions stay fixed. This check cannot estimate variation across independent days.</p></article>
+<article class="note"><div class="tag">Hypothetical economics</div><h2>What if part of the exposure is recovered?</h2>
+<label>Assumed review cost and recovery<select id="scenario"></select></label>
+<p id="money" aria-live="polite"></p><p>Amounts use source units. Actual recovery and prevented losses are unknown. With equal review counts, equal costs cancel in the difference.</p></article></div>
+<details><summary>Data quality and cohort</summary><p id="audit"></p><p>Time measures elapsed seconds. The anonymized features cannot identify customers or explain fraud causes. Repeated records can represent separate events.</p></details>
+<details><summary>Investigation memo</summary><div id="memo"></div></details>
+<footer id="source"></footer></div></main>
+<script type="application/json" id="bundle">/*BUNDLE*/</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US'), signed=n=>n>0?'+'+n:String(n);
+const data=JSON.parse($('bundle').textContent);
+const labels={Original:'Original · Disagreement',Distinct:'Exact repeats removed',Frozen:'Frozen · Disagreement',Adaptive:'Adaptive reserve',Logistic:'Logistic regression'};
+const names={Original:'Disagreement',Distinct:'Disagreement',Frozen:'Disagreement',Adaptive:'Adaptive',Logistic:'Logistic'};
+const columns=['hour','available','positives','reviews','risk_hits','challenger_hits','added','displaced','net','risk_cumulative','challenger_cumulative'];
+let current,series;
+function options(id,items,preferred){
+ const s=$(id);s.replaceChildren();
+ for(const [value,name] of items)s.add(new Option(name,value));
+ if(items.some(x=>String(x[0])===String(preferred)))s.value=String(preferred);
+}
+function setRun(){
+ const keys=$('run').value==='ref'?['Original','Distinct','Frozen']:['Adaptive','Logistic'];
+ options('group',keys.map(k=>[k,labels[k]]));setGroup();
+}
+function setGroup(){
+ const g=$('group').value;
+ const delays=g==='Adaptive'?[1,3,6,24]:[g==='Frozen'||g==='Logistic'?24:1];
+ options('delay',delays.map(n=>[n,g==='Logistic'?'Frozen vs 1 h':n===24?'24 h · frozen':n+' h']));
+ $('delay').disabled=delays.length===1;draw();
+}
+function table(id,rows,highlight){
+ $(id).replaceChildren(...rows.map(row=>{
+  const tr=document.createElement('tr');if(row[0]===highlight)tr.className='chosen';
+  row.forEach((v,i)=>{const el=document.createElement(i?'td':'th');if(!i)el.scope='row';el.textContent=v;tr.append(el)});return tr;
+ }));
+}
+function cumulative(rows){
+ let a=0,b=0;
+ return rows.map((r,h)=>{a+=r[3];b+=r[4];return [h,...r,r[5]-r[6],a,b]});
+}
+function plot(){
+ const mobile=window.innerWidth<550,W=mobile?330:610,H=mobile?216:230,L=34,R=W-34,T=17,B=H-29;
+ const top=Math.ceil(Math.max(current.total.hits,current.total.baseline_hits,1)/20)*20;
+ const x=i=>L+(R-L)*i/24,y=n=>B-n/top*(B-T);
+ let svg='<svg role="img" aria-labelledby="title" viewBox="0 0 '+W+' '+H+'"><title id="title">Cumulative detections by completed hour. See hourly evidence for values.</title>';
+ for(let i=0;i<=4;i++){
+  const v=top*i/4;svg+='<path d="M'+L+' '+y(v)+' H'+R+'" stroke="#d9e4df"/><text x="26" y="'+(y(v)+4)+'" fill="#456169" font-size="12" text-anchor="end">'+v+'</text>';
+  svg+='<text x="'+x(i*6)+'" y="'+(H-6)+'" font-size="12" fill="#456169" text-anchor="middle">'+i*6+'h</text>';
+ }
+ for(const j of [10,9]){
+  const value=series[23][j],points=[x(0)+','+y(0),...series.map((r,i)=>x(i+1)+','+y(r[j]))].join(' ');
+  const color=j===10?'#007668':'#844a23';
+  svg+='<polyline data-end="'+value+'" fill="none" stroke="'+color+'" stroke-width="'+(j===10?4:2.5)+'" stroke-linejoin="round" stroke-dasharray="'+(j===10?'none':'6 5')+'" points="'+points+'"/>';
+ }
+ $('curve').innerHTML=svg+'</svg>';
+}
+function money(){
+ const q=current.scenarios.find(x=>x[0]===$('scenario').value);
+ $('money').textContent=q?'Flagged exposure was '+q[3]+' for the challenger and '+q[4]+' for risk. Modeled difference at equal cost: '+q[5]+' source units.':'Scenario unavailable or unselected. Choose assumptions to see the modeled difference.';
+}
+function draw(){
+ const g=$('group').value,k=Number($('budget').value),delay=Number($('delay').value);
+ const set=data.panels.filter(p=>p.group===g&&p.delay===delay);
+ current=set.find(p=>p.K===k);
+ const t=current.total,n=t.added-t.displaced;
+ series=cumulative(current.rows);
+ $('metrics').innerHTML=[[names[g],t.hits,true],['Risk ranking',t.baseline_hits,true],['Added',t.added],['Displaced',t.displaced],['Net change',signed(n)]].map(([label,v,den],i)=>'<div class="metric"><small>'+label+'</small><strong class="'+(i===4?(n<0?'negative':'positive'):'')+'">'+v+'</strong>'+(den?'<span> / '+t.positives+'</span>':'')+'</div>').join('');
+ $('context').textContent=fmt(t.reviews)+' reviews per queue · '+fmt(t.available)+' eligible transactions · '+t.positives+' labeled frauds · '+(g==='Logistic'?'Frozen logistic vs 1-hour ridge updates':delay+'-hour feedback delay');
+ $('legend').textContent=names[g];plot();
+ $('endpoint').textContent='After 24 hours: '+names[g]+' '+t.hits+' · Risk '+t.baseline_hits+(t.hits===t.baseline_hits?' · The curves finish together.':'');
+ table('trade',set.map(p=>[p.K,p.total.baseline_hits,p.total.hits,signed(p.total.hits-p.total.baseline_hits)]),k);
+ $('finding').textContent=n===0?(t.added?'Same total, different cases. ':'Same fraud cases caught. '):(n>0?'More catches overall. ':'Fewer catches overall. ')+''; 
+ $('finding').textContent+=t.added+' caught only by the challenger, '+t.displaced+' only by risk.';
+ $('rule').textContent=g==='Logistic'?'A frozen logistic model ranks every case. The ridge baseline learns from released reviews.':(g==='Adaptive'?'The challenger probes every third hour. Extra reserve depends on released outcomes. ':'The challenger keeps the top '+(k-Math.floor(k/10))+' ridge picks. ')+ 'Linear ridge ranks the remaining candidates for up to '+Math.floor(k/10)+(k===10?' slot.':' slots.');
+ $('head').replaceChildren(...['Hour','Pool','Frauds','Reviews','Risk','Challenger','Added','Lost','Net','Risk sum','Challenger sum'].map(v=>{let th=document.createElement('th');th.scope='col';th.textContent=v;return th}));
+ table('rows',series);
+ $('sensitivity').textContent='Challenger vs risk by hour: '+[1,0,-1].map((v,i)=>series.filter(r=>Math.sign(r[8])===v).length+[' wins',' ties',' losses'][i]).join(' · ')+'.';
+ table('blocks',current.omit.map((v,i)=>[i*6+'–'+(i*6+5),signed(v)]));
+ options('scenario',[['','Choose a scenario'],...current.scenarios.map(q=>[q[0],q[1]+' units per review · '+Number(q[2])*100+'% recovery'])]);money();
+ const a=data.audit;
+ $('audit').textContent=fmt(a.rows)+' source rows · '+a.positives+' frauds · '+fmt(a.zero_amounts)+' zero amounts · '+fmt(a.exact_repeats)+' exact repeats. '+(g==='Distinct'?'This retrospective cohort removes exact repeats using the label.':'This comparison retains repeated rows.');
+ $('memo').textContent=current.id==='Original-k50-d1-fixed-vs-risk'?data.memo.replace(/^# /,'').replaceAll('**',''):'No verified memo is available for this selection.';
+ $('source').textContent='Aggregate evidence · '+current.id+' · Run '+current.source+' · Bundle v'+data.version;
+}
+function csvCell(v){
+ let s=String(v);if(typeof v==='string'&&/^[\s]*[=+@-]/.test(s))s="'"+s;
+ return '"'+s.replaceAll('"','""')+'"';
+}
+function csv(){
+ const keys=['comparison_id','run_id','budget','delay_hours'];
+ return [[...keys,...columns],...series.map(row=>[current.id,current.source,current.K,current.delay,...row])].map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n';
+}
+function save(){
+ const url=URL.createObjectURL(new Blob([csv()],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download=current.id+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function validBundle(d){
+ if(!d||d.version!==1||!Array.isArray(d.panels)||d.panels.length!==24)return false;
+ const ids=new Set();
+ for(const p of d.panels){
+  if(!Object.hasOwn(labels,p.group)||![10,25,50].includes(p.K)||!Array.isArray(p.rows)||p.rows.length!==24||!p.total)return false;
+  const allowed=p.group==='Adaptive'?[1,3,6,24]:[p.group==='Frozen'||p.group==='Logistic'?24:1];
+  if(!allowed.includes(p.delay))return false;
+  ids.add([p.group,p.K,p.delay].join('/'));
+  if(!p.rows.every(r=>Array.isArray(r)&&r.length===7&&r.every(v=>Number.isSafeInteger(v)&&v>=0)&&r[2]===Math.min(p.K,r[0])&&r[4]-r[3]===r[5]-r[6]))return false;
+  if(!['available','positives','reviews','baseline_hits','hits','added','displaced'].every((key,i)=>p.total[key]===p.rows.reduce((n,r)=>n+r[i],0)))return false;
+  if(!Array.isArray(p.omit)||p.omit.length!==4||!p.omit.every(Number.isSafeInteger))return false;
+ }
+ return ids.size===24;
+}
+if(validBundle(data)){
+ $('run').value='ref';$('budget').value='50';$('app').hidden=false;
+ $('run').onchange=setRun;$('group').onchange=setGroup;$('budget').onchange=draw;$('delay').onchange=draw;
+ $('scenario').onchange=money;$('download').onclick=save;window.addEventListener('resize',()=>{if(current)plot()});
+ window.addEventListener('pageshow',()=>{ $('run').value='ref';$('budget').value='50';setRun() });setRun();
+}else $('empty').hidden=false;
+</script></body></html>

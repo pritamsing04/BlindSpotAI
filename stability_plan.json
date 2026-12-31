@@ -1,0 +1,10 @@
+{
+ "primary": "Original-k50-d1-fixed-vs-risk",
+ "primary_reason": "Recheck the previously observed fixed-reserve advantage at the largest reference capacity.",
+ "status": "exploratory, day two previously examined",
+ "secondary": ["other capacities and delays", "adaptive vs risk, fixed and probe_only", "frozen model controls", "exact distinct and frozen reference", "random reserve vs risk"],
+ "blocks": [[0,6],[6,12],[12,18],[18,24]],
+ "seeds": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29],
+ "reserve_fraction": "0.1",
+ "sparse_rule": "Fewer than two positive blocks or any nonpositive omission total calls for more data. Require positive net in both sensitivity variants before a prospective trial."
+}

@@ -1,0 +1,13 @@
+scenario_id,assumed_cost,assumed_recovery,unit
+S001,0,0,source_amount
+S002,0,0.25,source_amount
+S003,0,0.5,source_amount
+S004,0,1,source_amount
+S005,1,0,source_amount
+S006,1,0.25,source_amount
+S007,1,0.5,source_amount
+S008,1,1,source_amount
+S009,2,0,source_amount
+S010,2,0.25,source_amount
+S011,2,0.5,source_amount
+S012,2,1,source_amount

@@ -1,0 +1,62 @@
+{
+  "url": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+  "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+  "bytes": 150828752,
+  "retrieved_utc": null,
+  "counts": {
+    "rows": 284807,
+    "positives": 492,
+    "train_rows": 144786,
+    "train_positives": 281,
+    "test_rows": 140021,
+    "test_positives": 211
+  },
+  "run_id": "d386c18c1eba4ea1a8a9bf04519f4d4b",
+  "parent_run_ids": [
+    "f7e93bab01b4482bbf521cd3edbac6f9",
+    "b520fe7967dc430baad4430907b7bece",
+    "e2b704721e994a49851e665727ddb57b"
+  ],
+  "parent_hashes": {
+    "f7e93bab01b4482bbf521cd3edbac6f9": "4ae74726eb02278fe6817642c78416c0a38d4415688eebe3f20d13c0227b9c09",
+    "b520fe7967dc430baad4430907b7bece": "1574368b1143c3cf0f67435881aaaefc0b60efdc3f07ae5563f496ffc45bd411",
+    "e2b704721e994a49851e665727ddb57b": "223fcbd2b5ad49616784def8922e723db708db69bd92c718052a3d5de3079fee"
+  },
+  "created_utc": "2026-12-30T15:54:08.443101+00:00",
+  "python": "3.12.16",
+  "machine": "arm64",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "seed": 42,
+  "config": {
+    "unit": "source_amount",
+    "costs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "rates": [
+      "0",
+      "0.25",
+      "0.5",
+      "1"
+    ],
+    "precision": 128
+  },
+  "code_sha256": {
+    "economics.py": "914bb9e5b79cc6b0abb5537ac5e86c58a955700f08011c2499648752b22b4e6f",
+    "stability.py": "7167b903ad50f634f526151bb64a6f3a5baff1c8176b80592aa894ec018e1628",
+    "adaptive.py": "7163db9bac4bd7aa3e5b437e0cebfd4d3fedd64c2bafba1bb1173c4bb2520131",
+    "fixed_budget.py": "f3abeb23734980c4a0c86086882b6c3801e164a64ae643d53c7a40a688c8d2fd",
+    "blindspots.py": "d252a64a7ef6160acf54554977a89c8eb8f23a6fca9f3224f94855b94b16275f",
+    "baselines.py": "d88a6e7a0df30c1b9330c34d974d10b87453d32caebd86ec45e25edefb0cfa21",
+    "experiment.py": "96961df5227abc1bd96f91527a12dafcb8a4fb0105d9aa4ed23c99b1f31a2e9e",
+    "replay.py": "e3f8a0fbde33c96e1e539c7232bdce7569ad5c935863955d54007e920d3c9e80",
+    "provenance.py": "08d179ec1ec8362590b3df9e3028627ea2f2e32ca281b099339c4d5901ef93a9",
+    "requirements.lock": "038e1c8d13f6c77ad2ec823a22552151ad228b8e93f0f4ad530988c0bef9ba44"
+  },
+  "outputs": {
+    "economics.csv": "6cf3ebc56009cb5449b628154569b1e449c8900c6c5e7fa699a2bc3b7997c2eb",
+    "assumptions.csv": "ac4a231e94a56b987a7bea86a7aaf7649fc99cb1fc1724eb5bd139d2b4644d95"
+  }
+}

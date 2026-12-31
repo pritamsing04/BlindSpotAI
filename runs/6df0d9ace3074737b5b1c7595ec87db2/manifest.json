@@ -1,0 +1,35 @@
+{
+  "run_id": "6df0d9ace3074737b5b1c7595ec87db2",
+  "parent_run_ids": [
+    "f7e93bab01b4482bbf521cd3edbac6f9",
+    "b520fe7967dc430baad4430907b7bece",
+    "e2b704721e994a49851e665727ddb57b",
+    "d386c18c1eba4ea1a8a9bf04519f4d4b",
+    "c77c25e4806e4e3da3b8b37cf8c8d6d2"
+  ],
+  "parent_hashes": {
+    "f7e93bab01b4482bbf521cd3edbac6f9": "4ae74726eb02278fe6817642c78416c0a38d4415688eebe3f20d13c0227b9c09",
+    "b520fe7967dc430baad4430907b7bece": "1574368b1143c3cf0f67435881aaaefc0b60efdc3f07ae5563f496ffc45bd411",
+    "e2b704721e994a49851e665727ddb57b": "223fcbd2b5ad49616784def8922e723db708db69bd92c718052a3d5de3079fee",
+    "d386c18c1eba4ea1a8a9bf04519f4d4b": "c0b0ddaa9fe380ad5a74a830e8d466523cc42bccb81b067f67bf102113def7fc",
+    "c77c25e4806e4e3da3b8b37cf8c8d6d2": "49d324a08c3851106379c29ad20d6c46af85e87421e42e7e29e7ba24bc616587"
+  },
+  "created_utc": "2026-12-30T17:51:33.940553+00:00",
+  "python": "3.12.16",
+  "machine": "arm64",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "comparison": "Original-k50-d1-fixed-vs-risk",
+  "generation": "template",
+  "seed": null,
+  "code_sha256": {
+    "memo.py": "efd451d7d08c04e0675ba3e5394b7488f8beae280c4f311dd22f2ae3dd51918a",
+    "economics.py": "914bb9e5b79cc6b0abb5537ac5e86c58a955700f08011c2499648752b22b4e6f",
+    "stability.py": "7167b903ad50f634f526151bb64a6f3a5baff1c8176b80592aa894ec018e1628",
+    "requirements.lock": "038e1c8d13f6c77ad2ec823a22552151ad228b8e93f0f4ad530988c0bef9ba44"
+  },
+  "outputs": {
+    "evidence.json": "15056a756f3d103b7c05f45802f3e26be8ae0e2dcb3af318c28b4a7fa2d90fba",
+    "memo.md": "61a3a6499c325718a3ec43349609b07e3d69c2d2d3cb4b389b7b597a7a54c7cd"
+  }
+}

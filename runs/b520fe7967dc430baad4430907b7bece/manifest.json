@@ -1,0 +1,64 @@
+{
+  "url": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+  "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+  "bytes": 150828752,
+  "retrieved_utc": null,
+  "counts": {
+    "rows": 284807,
+    "positives": 492,
+    "train_rows": 144786,
+    "train_positives": 281,
+    "test_rows": 140021,
+    "test_positives": 211
+  },
+  "run_id": "b520fe7967dc430baad4430907b7bece",
+  "parent_run_ids": [
+    "f7e93bab01b4482bbf521cd3edbac6f9"
+  ],
+  "parent_manifest_sha256": "4ae74726eb02278fe6817642c78416c0a38d4415688eebe3f20d13c0227b9c09",
+  "created_utc": "2026-12-30T07:14:07.913629+00:00",
+  "python": "3.12.16",
+  "machine": "arm64",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "seed": 42,
+  "config_sha256": "6d71c8ba40db3c09db2fab32bb20a4fe3f3335998db80239a20476ef507ccd07",
+  "budgets": [
+    10,
+    25,
+    50
+  ],
+  "delays": [
+    1,
+    3,
+    6,
+    24
+  ],
+  "policies": [
+    "risk",
+    "fixed",
+    "adaptive",
+    "adaptive_frozen",
+    "fixed_frozen",
+    "probe_only"
+  ],
+  "no_feedback_score_parity": true,
+  "phase06_matched_hours": 144,
+  "code_sha256": {
+    "adaptive.py": "7163db9bac4bd7aa3e5b437e0cebfd4d3fedd64c2bafba1bb1173c4bb2520131",
+    "fixed_budget.py": "f3abeb23734980c4a0c86086882b6c3801e164a64ae643d53c7a40a688c8d2fd",
+    "blindspots.py": "d252a64a7ef6160acf54554977a89c8eb8f23a6fca9f3224f94855b94b16275f",
+    "baselines.py": "d88a6e7a0df30c1b9330c34d974d10b87453d32caebd86ec45e25edefb0cfa21",
+    "experiment.py": "96961df5227abc1bd96f91527a12dafcb8a4fb0105d9aa4ed23c99b1f31a2e9e",
+    "replay.py": "e3f8a0fbde33c96e1e539c7232bdce7569ad5c935863955d54007e920d3c9e80",
+    "provenance.py": "08d179ec1ec8362590b3df9e3028627ea2f2e32ca281b099339c4d5901ef93a9",
+    "requirements.lock": "038e1c8d13f6c77ad2ec823a22552151ad228b8e93f0f4ad530988c0bef9ba44"
+  },
+  "outputs": {
+    "validation.csv": "3646a1ebebac8e9f39c1d74795a6767ae0471ac03bc1bacee4cc71d1ce62278c",
+    "decisions.csv": "dcbf5e0c7d1e502619baf9bdf343350c33c058ad5574c161ef68558ceba1ee1d",
+    "decision_config.json": "6d71c8ba40db3c09db2fab32bb20a4fe3f3335998db80239a20476ef507ccd07",
+    "totals.csv": "308b70a33f6507571c0ed4042e9e0aca637f14e9a960601dda98fdad08eda1dc",
+    "hourly.csv": "78109a77cbbad01647f75a1f8bacf5c49a997f85753235ad83a09514d1886e10"
+  }
+}

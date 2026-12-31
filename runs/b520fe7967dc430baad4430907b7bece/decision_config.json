@@ -1,0 +1,72 @@
+{
+  "rule": {
+    "interval": 3,
+    "minimum": 2,
+    "threshold_pct": 20
+  },
+  "grid": [
+    {
+      "interval": 3,
+      "minimum": 4,
+      "threshold_pct": 20
+    },
+    {
+      "interval": 3,
+      "minimum": 4,
+      "threshold_pct": 10
+    },
+    {
+      "interval": 3,
+      "minimum": 2,
+      "threshold_pct": 20
+    },
+    {
+      "interval": 3,
+      "minimum": 2,
+      "threshold_pct": 10
+    },
+    {
+      "interval": 2,
+      "minimum": 4,
+      "threshold_pct": 20
+    },
+    {
+      "interval": 2,
+      "minimum": 4,
+      "threshold_pct": 10
+    },
+    {
+      "interval": 2,
+      "minimum": 2,
+      "threshold_pct": 20
+    },
+    {
+      "interval": 2,
+      "minimum": 2,
+      "threshold_pct": 10
+    }
+  ],
+  "selection": "most_hits_then_grid_order",
+  "fallback": {
+    "interval": 3,
+    "minimum": 4,
+    "threshold_pct": 20
+  },
+  "sparse_action": "risk except periodic probes starting at hour 0",
+  "tie_rule": "first in grid among candidates with at least one eligible nonprobe hour",
+  "validation_budget": 25,
+  "validation_delay": 1,
+  "folds": [
+    [
+      12,
+      18
+    ],
+    [
+      18,
+      24
+    ]
+  ],
+  "reserve": "floor(m/10)",
+  "frozen_utc": "2026-12-30T07:14:04.940172+00:00",
+  "seed": 42
+}

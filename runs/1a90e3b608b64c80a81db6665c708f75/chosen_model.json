@@ -1,0 +1,175 @@
+{
+  "winners": {
+    "logistic": "LR02",
+    "histogram": "HG01",
+    "overall": "LR02"
+  },
+  "features": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "grid": {
+    "version": 1,
+    "seed": 42,
+    "budget": 25,
+    "fold_hours": [
+      [
+        12,
+        18
+      ],
+      [
+        18,
+        24
+      ]
+    ],
+    "tie_rule": "first in config list",
+    "boost": {
+      "iterations": 32,
+      "bins": 64,
+      "min_leaf": 20,
+      "l2": 1.0
+    },
+    "configs": [
+      [
+        "LR01",
+        "logistic",
+        {
+          "C": 0.1,
+          "balanced": false
+        }
+      ],
+      [
+        "LR02",
+        "logistic",
+        {
+          "C": 0.1,
+          "balanced": true
+        }
+      ],
+      [
+        "LR03",
+        "logistic",
+        {
+          "C": 1,
+          "balanced": false
+        }
+      ],
+      [
+        "LR04",
+        "logistic",
+        {
+          "C": 1,
+          "balanced": true
+        }
+      ],
+      [
+        "LR05",
+        "logistic",
+        {
+          "C": 10,
+          "balanced": false
+        }
+      ],
+      [
+        "LR06",
+        "logistic",
+        {
+          "C": 10,
+          "balanced": true
+        }
+      ],
+      [
+        "HG01",
+        "histogram",
+        {
+          "max_leaf_nodes": 7,
+          "learning_rate": 0.05
+        }
+      ],
+      [
+        "HG02",
+        "histogram",
+        {
+          "max_leaf_nodes": 7,
+          "learning_rate": 0.1
+        }
+      ],
+      [
+        "HG03",
+        "histogram",
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.05
+        }
+      ],
+      [
+        "HG04",
+        "histogram",
+        {
+          "max_leaf_nodes": 15,
+          "learning_rate": 0.1
+        }
+      ],
+      [
+        "HG05",
+        "histogram",
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.05
+        }
+      ],
+      [
+        "HG06",
+        "histogram",
+        {
+          "max_leaf_nodes": 31,
+          "learning_rate": 0.1
+        }
+      ],
+      [
+        "R59",
+        "ridge",
+        {
+          "width": 59
+        }
+      ],
+      [
+        "R30",
+        "ridge",
+        {
+          "width": 30
+        }
+      ]
+    ]
+  },
+  "frozen_utc": "2026-12-30T07:05:42.592076+00:00",
+  "grid_sha256": "fe55987d45a959fbbb52a061ba643ba565d11a1b0210c2439dad1ae1ef44aaf3",
+  "run_id": "1a90e3b608b64c80a81db6665c708f75"
+}

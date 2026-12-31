@@ -1,0 +1,4 @@
+K,seeds,mean,sample_sd,median,p05,p95,minimum,maximum,source
+10,30,124.0,0.0,124.0,124.0,124.0,124,124,policy randomness only
+25,30,166.03333333333333,0.18257418583505536,166.0,166.0,166.0,166,167,policy randomness only
+50,30,177.1,0.30512857662936466,177.0,177.0,178.0,177,178,policy randomness only

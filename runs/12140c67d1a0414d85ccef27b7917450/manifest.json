@@ -1,0 +1,109 @@
+{
+  "url": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+  "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+  "bytes": 150828752,
+  "retrieved_utc": null,
+  "counts": {
+    "rows": 284807,
+    "positives": 492,
+    "train_rows": 144786,
+    "train_positives": 281,
+    "test_rows": 140021,
+    "test_positives": 211
+  },
+  "run_id": "12140c67d1a0414d85ccef27b7917450",
+  "parent_run_ids": [
+    "1a90e3b608b64c80a81db6665c708f75"
+  ],
+  "parent_manifest_sha256": "8742584abd919fa3706808fb200e700c18363c5c99ffad3c8f3d399d3cf70067",
+  "created_utc": "2026-12-30T07:07:54.815541+00:00",
+  "python": "3.12.16",
+  "machine": "arm64",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "code_sha256": {
+    "blindspots.py": "d252a64a7ef6160acf54554977a89c8eb8f23a6fca9f3224f94855b94b16275f",
+    "baselines.py": "d88a6e7a0df30c1b9330c34d974d10b87453d32caebd86ec45e25edefb0cfa21",
+    "grid_v1.json": "fe55987d45a959fbbb52a061ba643ba565d11a1b0210c2439dad1ae1ef44aaf3",
+    "replay.py": "e3f8a0fbde33c96e1e539c7232bdce7569ad5c935863955d54007e920d3c9e80",
+    "experiment.py": "96961df5227abc1bd96f91527a12dafcb8a4fb0105d9aa4ed23c99b1f31a2e9e",
+    "provenance.py": "08d179ec1ec8362590b3df9e3028627ea2f2e32ca281b099339c4d5901ef93a9",
+    "requirements.lock": "038e1c8d13f6c77ad2ec823a22552151ad228b8e93f0f4ad530988c0bef9ba44"
+  },
+  "config": {
+    "baseline": "LR02",
+    "budget": 25,
+    "delay": 24,
+    "reserve": "floor(K/10)",
+    "features": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "Amount"
+    ],
+    "linear": "R30",
+    "forest": {
+      "seed": 42,
+      "trees": 100,
+      "sample": 256,
+      "depth": 8,
+      "training_rows": 144505,
+      "population": "day one Class 0",
+      "score": "negative score_samples"
+    },
+    "quantiles": {
+      "risk": [
+        0.5,
+        0.9,
+        0.99
+      ],
+      "amount": [
+        0.25,
+        0.5,
+        0.75
+      ]
+    },
+    "day_one_cuts": {
+      "risk": [
+        -3.26240026857518,
+        -1.5800474162017708,
+        1.4974795124807874
+      ],
+      "amount": [
+        5.99,
+        23.395,
+        80.0
+      ]
+    },
+    "small_below_positives": 10
+  },
+  "outputs": {
+    "paired_counts.csv": "5a3ecbc416f74ed154fd27a34b5e2644a1604ebcef06e6be2384f15d37acf794",
+    "miss_bands.csv": "a9d0530146c62fa40bce7153bd3bbcd43e8b809ef2fab953a6de14cb17cfd0c7"
+  }
+}

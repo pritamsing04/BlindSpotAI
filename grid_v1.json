@@ -1,0 +1,20 @@
+{
+  "version": 1, "seed": 42, "budget": 25, "fold_hours": [[12,18],[18,24]],
+  "tie_rule": "first in config list", "boost": {"iterations": 32, "bins": 64, "min_leaf": 20, "l2": 1.0},
+  "configs": [
+    ["LR01","logistic",{"C":0.1,"balanced":false}],
+    ["LR02","logistic",{"C":0.1,"balanced":true}],
+    ["LR03","logistic",{"C":1,"balanced":false}],
+    ["LR04","logistic",{"C":1,"balanced":true}],
+    ["LR05","logistic",{"C":10,"balanced":false}],
+    ["LR06","logistic",{"C":10,"balanced":true}],
+    ["HG01","histogram",{"max_leaf_nodes":7,"learning_rate":0.05}],
+    ["HG02","histogram",{"max_leaf_nodes":7,"learning_rate":0.1}],
+    ["HG03","histogram",{"max_leaf_nodes":15,"learning_rate":0.05}],
+    ["HG04","histogram",{"max_leaf_nodes":15,"learning_rate":0.1}],
+    ["HG05","histogram",{"max_leaf_nodes":31,"learning_rate":0.05}],
+    ["HG06","histogram",{"max_leaf_nodes":31,"learning_rate":0.1}],
+    ["R59","ridge",{"width":59}],
+    ["R30","ridge",{"width":30}]
+  ]
+}

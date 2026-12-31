@@ -1,0 +1,649 @@
+variant,budget,policy,hour,pool,frauds,reviews,hits,extra,lost
+Original,10,Risk,0,3732,4,10,1,0,0
+Original,10,Risk,1,2003,8,10,5,0,0
+Original,10,Risk,2,1752,36,10,10,0,0
+Original,10,Risk,3,1671,4,10,4,0,0
+Original,10,Risk,4,1127,17,10,10,0,0
+Original,10,Risk,5,1309,0,10,0,0,0
+Original,10,Risk,6,2270,6,10,4,0,0
+Original,10,Risk,7,3875,0,10,0,0,0
+Original,10,Risk,8,5097,4,10,4,0,0
+Original,10,Risk,9,7960,1,10,1,0,0
+Original,10,Risk,10,8310,6,10,4,0,0
+Original,10,Risk,11,8339,10,10,8,0,0
+Original,10,Risk,12,7688,8,10,5,0,0
+Original,10,Risk,13,7780,8,10,7,0,0
+Original,10,Risk,14,8541,10,10,8,0,0
+Original,10,Risk,15,8625,12,10,9,0,0
+Original,10,Risk,16,8667,8,10,6,0,0
+Original,10,Risk,17,8284,17,10,10,0,0
+Original,10,Risk,18,8432,18,10,10,0,0
+Original,10,Risk,19,7655,12,10,8,0,0
+Original,10,Risk,20,7776,10,10,9,0,0
+Original,10,Risk,21,7808,2,10,1,0,0
+Original,10,Risk,22,6464,6,10,3,0,0
+Original,10,Risk,23,4856,4,10,3,0,0
+Original,10,Random audit,0,3732,4,10,1,0,0
+Original,10,Random audit,1,2003,8,10,4,0,1
+Original,10,Random audit,2,1752,36,10,9,0,1
+Original,10,Random audit,3,1671,4,10,4,0,0
+Original,10,Random audit,4,1127,17,10,9,0,1
+Original,10,Random audit,5,1309,0,10,0,0,0
+Original,10,Random audit,6,2270,6,10,4,0,0
+Original,10,Random audit,7,3875,0,10,0,0,0
+Original,10,Random audit,8,5097,4,10,4,0,0
+Original,10,Random audit,9,7960,1,10,1,0,0
+Original,10,Random audit,10,8310,6,10,4,0,0
+Original,10,Random audit,11,8339,10,10,7,0,1
+Original,10,Random audit,12,7688,8,10,5,0,0
+Original,10,Random audit,13,7780,8,10,7,0,0
+Original,10,Random audit,14,8541,10,10,8,0,0
+Original,10,Random audit,15,8625,12,10,9,0,0
+Original,10,Random audit,16,8667,8,10,6,0,0
+Original,10,Random audit,17,8284,17,10,9,0,1
+Original,10,Random audit,18,8432,18,10,9,0,1
+Original,10,Random audit,19,7655,12,10,8,0,0
+Original,10,Random audit,20,7776,10,10,9,0,0
+Original,10,Random audit,21,7808,2,10,1,0,0
+Original,10,Random audit,22,6464,6,10,3,0,0
+Original,10,Random audit,23,4856,4,10,3,0,0
+Original,10,Disagreement,0,3732,4,10,1,0,0
+Original,10,Disagreement,1,2003,8,10,5,0,0
+Original,10,Disagreement,2,1752,36,10,10,1,1
+Original,10,Disagreement,3,1671,4,10,4,0,0
+Original,10,Disagreement,4,1127,17,10,10,1,1
+Original,10,Disagreement,5,1309,0,10,0,0,0
+Original,10,Disagreement,6,2270,6,10,4,0,0
+Original,10,Disagreement,7,3875,0,10,0,0,0
+Original,10,Disagreement,8,5097,4,10,4,0,0
+Original,10,Disagreement,9,7960,1,10,1,0,0
+Original,10,Disagreement,10,8310,6,10,4,0,0
+Original,10,Disagreement,11,8339,10,10,8,0,0
+Original,10,Disagreement,12,7688,8,10,5,0,0
+Original,10,Disagreement,13,7780,8,10,7,0,0
+Original,10,Disagreement,14,8541,10,10,8,0,0
+Original,10,Disagreement,15,8625,12,10,9,0,0
+Original,10,Disagreement,16,8667,8,10,6,0,0
+Original,10,Disagreement,17,8284,17,10,10,1,1
+Original,10,Disagreement,18,8432,18,10,10,1,1
+Original,10,Disagreement,19,7655,12,10,8,0,0
+Original,10,Disagreement,20,7776,10,10,9,0,0
+Original,10,Disagreement,21,7808,2,10,1,0,0
+Original,10,Disagreement,22,6464,6,10,3,0,0
+Original,10,Disagreement,23,4856,4,10,3,0,0
+Original,25,Risk,0,3732,4,25,1,0,0
+Original,25,Risk,1,2003,8,25,7,0,0
+Original,25,Risk,2,1752,36,25,25,0,0
+Original,25,Risk,3,1671,4,25,4,0,0
+Original,25,Risk,4,1127,17,25,16,0,0
+Original,25,Risk,5,1309,0,25,0,0,0
+Original,25,Risk,6,2270,6,25,4,0,0
+Original,25,Risk,7,3875,0,25,0,0,0
+Original,25,Risk,8,5097,4,25,4,0,0
+Original,25,Risk,9,7960,1,25,1,0,0
+Original,25,Risk,10,8310,6,25,5,0,0
+Original,25,Risk,11,8339,10,25,8,0,0
+Original,25,Risk,12,7688,8,25,5,0,0
+Original,25,Risk,13,7780,8,25,7,0,0
+Original,25,Risk,14,8541,10,25,8,0,0
+Original,25,Risk,15,8625,12,25,10,0,0
+Original,25,Risk,16,8667,8,25,8,0,0
+Original,25,Risk,17,8284,17,25,16,0,0
+Original,25,Risk,18,8432,18,25,15,0,0
+Original,25,Risk,19,7655,12,25,8,0,0
+Original,25,Risk,20,7776,10,25,9,0,0
+Original,25,Risk,21,7808,2,25,1,0,0
+Original,25,Risk,22,6464,6,25,3,0,0
+Original,25,Risk,23,4856,4,25,3,0,0
+Original,25,Random audit,0,3732,4,25,1,0,0
+Original,25,Random audit,1,2003,8,25,7,0,0
+Original,25,Random audit,2,1752,36,25,23,0,2
+Original,25,Random audit,3,1671,4,25,4,0,0
+Original,25,Random audit,4,1127,17,25,16,0,0
+Original,25,Random audit,5,1309,0,25,0,0,0
+Original,25,Random audit,6,2270,6,25,4,0,0
+Original,25,Random audit,7,3875,0,25,0,0,0
+Original,25,Random audit,8,5097,4,25,4,0,0
+Original,25,Random audit,9,7960,1,25,1,0,0
+Original,25,Random audit,10,8310,6,25,5,0,0
+Original,25,Random audit,11,8339,10,25,8,0,0
+Original,25,Random audit,12,7688,8,25,5,0,0
+Original,25,Random audit,13,7780,8,25,7,0,0
+Original,25,Random audit,14,8541,10,25,8,0,0
+Original,25,Random audit,15,8625,12,25,10,0,0
+Original,25,Random audit,16,8667,8,25,8,0,0
+Original,25,Random audit,17,8284,17,25,16,0,0
+Original,25,Random audit,18,8432,18,25,15,0,0
+Original,25,Random audit,19,7655,12,25,8,0,0
+Original,25,Random audit,20,7776,10,25,9,0,0
+Original,25,Random audit,21,7808,2,25,1,0,0
+Original,25,Random audit,22,6464,6,25,3,0,0
+Original,25,Random audit,23,4856,4,25,3,0,0
+Original,25,Disagreement,0,3732,4,25,1,0,0
+Original,25,Disagreement,1,2003,8,25,7,0,0
+Original,25,Disagreement,2,1752,36,25,25,0,0
+Original,25,Disagreement,3,1671,4,25,4,0,0
+Original,25,Disagreement,4,1127,17,25,16,0,0
+Original,25,Disagreement,5,1309,0,25,0,0,0
+Original,25,Disagreement,6,2270,6,25,4,0,0
+Original,25,Disagreement,7,3875,0,25,0,0,0
+Original,25,Disagreement,8,5097,4,25,4,0,0
+Original,25,Disagreement,9,7960,1,25,1,0,0
+Original,25,Disagreement,10,8310,6,25,5,0,0
+Original,25,Disagreement,11,8339,10,25,8,0,0
+Original,25,Disagreement,12,7688,8,25,5,0,0
+Original,25,Disagreement,13,7780,8,25,7,0,0
+Original,25,Disagreement,14,8541,10,25,8,0,0
+Original,25,Disagreement,15,8625,12,25,10,0,0
+Original,25,Disagreement,16,8667,8,25,8,0,0
+Original,25,Disagreement,17,8284,17,25,16,0,0
+Original,25,Disagreement,18,8432,18,25,15,0,0
+Original,25,Disagreement,19,7655,12,25,8,0,0
+Original,25,Disagreement,20,7776,10,25,9,0,0
+Original,25,Disagreement,21,7808,2,25,1,0,0
+Original,25,Disagreement,22,6464,6,25,3,0,0
+Original,25,Disagreement,23,4856,4,25,3,0,0
+Original,50,Risk,0,3732,4,50,1,0,0
+Original,50,Risk,1,2003,8,50,7,0,0
+Original,50,Risk,2,1752,36,50,34,0,0
+Original,50,Risk,3,1671,4,50,4,0,0
+Original,50,Risk,4,1127,17,50,16,0,0
+Original,50,Risk,5,1309,0,50,0,0,0
+Original,50,Risk,6,2270,6,50,4,0,0
+Original,50,Risk,7,3875,0,50,0,0,0
+Original,50,Risk,8,5097,4,50,4,0,0
+Original,50,Risk,9,7960,1,50,1,0,0
+Original,50,Risk,10,8310,6,50,5,0,0
+Original,50,Risk,11,8339,10,50,8,0,0
+Original,50,Risk,12,7688,8,50,5,0,0
+Original,50,Risk,13,7780,8,50,7,0,0
+Original,50,Risk,14,8541,10,50,8,0,0
+Original,50,Risk,15,8625,12,50,10,0,0
+Original,50,Risk,16,8667,8,50,8,0,0
+Original,50,Risk,17,8284,17,50,16,0,0
+Original,50,Risk,18,8432,18,50,15,0,0
+Original,50,Risk,19,7655,12,50,8,0,0
+Original,50,Risk,20,7776,10,50,9,0,0
+Original,50,Risk,21,7808,2,50,1,0,0
+Original,50,Risk,22,6464,6,50,3,0,0
+Original,50,Risk,23,4856,4,50,3,0,0
+Original,50,Random audit,0,3732,4,50,1,0,0
+Original,50,Random audit,1,2003,8,50,7,0,0
+Original,50,Random audit,2,1752,36,50,34,0,0
+Original,50,Random audit,3,1671,4,50,4,0,0
+Original,50,Random audit,4,1127,17,50,16,0,0
+Original,50,Random audit,5,1309,0,50,0,0,0
+Original,50,Random audit,6,2270,6,50,4,0,0
+Original,50,Random audit,7,3875,0,50,0,0,0
+Original,50,Random audit,8,5097,4,50,4,0,0
+Original,50,Random audit,9,7960,1,50,1,0,0
+Original,50,Random audit,10,8310,6,50,5,0,0
+Original,50,Random audit,11,8339,10,50,8,0,0
+Original,50,Random audit,12,7688,8,50,5,0,0
+Original,50,Random audit,13,7780,8,50,7,0,0
+Original,50,Random audit,14,8541,10,50,8,0,0
+Original,50,Random audit,15,8625,12,50,10,0,0
+Original,50,Random audit,16,8667,8,50,8,0,0
+Original,50,Random audit,17,8284,17,50,16,0,0
+Original,50,Random audit,18,8432,18,50,15,0,0
+Original,50,Random audit,19,7655,12,50,8,0,0
+Original,50,Random audit,20,7776,10,50,9,0,0
+Original,50,Random audit,21,7808,2,50,1,0,0
+Original,50,Random audit,22,6464,6,50,3,0,0
+Original,50,Random audit,23,4856,4,50,3,0,0
+Original,50,Disagreement,0,3732,4,50,1,0,0
+Original,50,Disagreement,1,2003,8,50,8,1,0
+Original,50,Disagreement,2,1752,36,50,34,0,0
+Original,50,Disagreement,3,1671,4,50,4,0,0
+Original,50,Disagreement,4,1127,17,50,16,0,0
+Original,50,Disagreement,5,1309,0,50,0,0,0
+Original,50,Disagreement,6,2270,6,50,4,0,0
+Original,50,Disagreement,7,3875,0,50,0,0,0
+Original,50,Disagreement,8,5097,4,50,4,0,0
+Original,50,Disagreement,9,7960,1,50,1,0,0
+Original,50,Disagreement,10,8310,6,50,5,0,0
+Original,50,Disagreement,11,8339,10,50,8,0,0
+Original,50,Disagreement,12,7688,8,50,5,0,0
+Original,50,Disagreement,13,7780,8,50,7,0,0
+Original,50,Disagreement,14,8541,10,50,8,0,0
+Original,50,Disagreement,15,8625,12,50,10,0,0
+Original,50,Disagreement,16,8667,8,50,8,0,0
+Original,50,Disagreement,17,8284,17,50,16,0,0
+Original,50,Disagreement,18,8432,18,50,15,0,0
+Original,50,Disagreement,19,7655,12,50,9,1,0
+Original,50,Disagreement,20,7776,10,50,9,0,0
+Original,50,Disagreement,21,7808,2,50,2,1,0
+Original,50,Disagreement,22,6464,6,50,3,0,0
+Original,50,Disagreement,23,4856,4,50,3,0,0
+Distinct,10,Risk,0,3716,4,10,1,0,0
+Distinct,10,Risk,1,1995,8,10,6,0,0
+Distinct,10,Risk,2,1735,27,10,10,0,0
+Distinct,10,Risk,3,1669,4,10,4,0,0
+Distinct,10,Risk,4,1122,17,10,10,0,0
+Distinct,10,Risk,5,1309,0,10,0,0,0
+Distinct,10,Risk,6,2260,6,10,4,0,0
+Distinct,10,Risk,7,3867,0,10,0,0,0
+Distinct,10,Risk,8,5084,4,10,4,0,0
+Distinct,10,Risk,9,7926,1,10,1,0,0
+Distinct,10,Risk,10,8302,6,10,4,0,0
+Distinct,10,Risk,11,8307,10,10,8,0,0
+Distinct,10,Risk,12,7675,8,10,5,0,0
+Distinct,10,Risk,13,7758,8,10,7,0,0
+Distinct,10,Risk,14,8508,10,10,8,0,0
+Distinct,10,Risk,15,8567,12,10,9,0,0
+Distinct,10,Risk,16,8626,8,10,6,0,0
+Distinct,10,Risk,17,8256,16,10,10,0,0
+Distinct,10,Risk,18,8411,18,10,10,0,0
+Distinct,10,Risk,19,7621,12,10,8,0,0
+Distinct,10,Risk,20,7759,10,10,9,0,0
+Distinct,10,Risk,21,7754,2,10,1,0,0
+Distinct,10,Risk,22,6435,6,10,3,0,0
+Distinct,10,Risk,23,4828,4,10,3,0,0
+Distinct,10,Random audit,0,3716,4,10,1,0,0
+Distinct,10,Random audit,1,1995,8,10,5,0,1
+Distinct,10,Random audit,2,1735,27,10,9,0,1
+Distinct,10,Random audit,3,1669,4,10,4,0,0
+Distinct,10,Random audit,4,1122,17,10,9,0,1
+Distinct,10,Random audit,5,1309,0,10,0,0,0
+Distinct,10,Random audit,6,2260,6,10,4,0,0
+Distinct,10,Random audit,7,3867,0,10,0,0,0
+Distinct,10,Random audit,8,5084,4,10,4,0,0
+Distinct,10,Random audit,9,7926,1,10,1,0,0
+Distinct,10,Random audit,10,8302,6,10,4,0,0
+Distinct,10,Random audit,11,8307,10,10,7,0,1
+Distinct,10,Random audit,12,7675,8,10,5,0,0
+Distinct,10,Random audit,13,7758,8,10,7,0,0
+Distinct,10,Random audit,14,8508,10,10,8,0,0
+Distinct,10,Random audit,15,8567,12,10,9,0,0
+Distinct,10,Random audit,16,8626,8,10,6,0,0
+Distinct,10,Random audit,17,8256,16,10,9,0,1
+Distinct,10,Random audit,18,8411,18,10,9,0,1
+Distinct,10,Random audit,19,7621,12,10,8,0,0
+Distinct,10,Random audit,20,7759,10,10,9,0,0
+Distinct,10,Random audit,21,7754,2,10,1,0,0
+Distinct,10,Random audit,22,6435,6,10,3,0,0
+Distinct,10,Random audit,23,4828,4,10,3,0,0
+Distinct,10,Disagreement,0,3716,4,10,1,0,0
+Distinct,10,Disagreement,1,1995,8,10,6,0,0
+Distinct,10,Disagreement,2,1735,27,10,10,1,1
+Distinct,10,Disagreement,3,1669,4,10,4,0,0
+Distinct,10,Disagreement,4,1122,17,10,10,1,1
+Distinct,10,Disagreement,5,1309,0,10,0,0,0
+Distinct,10,Disagreement,6,2260,6,10,4,0,0
+Distinct,10,Disagreement,7,3867,0,10,0,0,0
+Distinct,10,Disagreement,8,5084,4,10,4,0,0
+Distinct,10,Disagreement,9,7926,1,10,1,0,0
+Distinct,10,Disagreement,10,8302,6,10,4,0,0
+Distinct,10,Disagreement,11,8307,10,10,8,0,0
+Distinct,10,Disagreement,12,7675,8,10,5,0,0
+Distinct,10,Disagreement,13,7758,8,10,7,0,0
+Distinct,10,Disagreement,14,8508,10,10,8,0,0
+Distinct,10,Disagreement,15,8567,12,10,9,0,0
+Distinct,10,Disagreement,16,8626,8,10,6,0,0
+Distinct,10,Disagreement,17,8256,16,10,10,0,0
+Distinct,10,Disagreement,18,8411,18,10,10,1,1
+Distinct,10,Disagreement,19,7621,12,10,8,0,0
+Distinct,10,Disagreement,20,7759,10,10,9,0,0
+Distinct,10,Disagreement,21,7754,2,10,1,0,0
+Distinct,10,Disagreement,22,6435,6,10,3,0,0
+Distinct,10,Disagreement,23,4828,4,10,3,0,0
+Distinct,25,Risk,0,3716,4,25,1,0,0
+Distinct,25,Risk,1,1995,8,25,7,0,0
+Distinct,25,Risk,2,1735,27,25,25,0,0
+Distinct,25,Risk,3,1669,4,25,4,0,0
+Distinct,25,Risk,4,1122,17,25,16,0,0
+Distinct,25,Risk,5,1309,0,25,0,0,0
+Distinct,25,Risk,6,2260,6,25,4,0,0
+Distinct,25,Risk,7,3867,0,25,0,0,0
+Distinct,25,Risk,8,5084,4,25,4,0,0
+Distinct,25,Risk,9,7926,1,25,1,0,0
+Distinct,25,Risk,10,8302,6,25,5,0,0
+Distinct,25,Risk,11,8307,10,25,8,0,0
+Distinct,25,Risk,12,7675,8,25,5,0,0
+Distinct,25,Risk,13,7758,8,25,7,0,0
+Distinct,25,Risk,14,8508,10,25,8,0,0
+Distinct,25,Risk,15,8567,12,25,10,0,0
+Distinct,25,Risk,16,8626,8,25,8,0,0
+Distinct,25,Risk,17,8256,16,25,15,0,0
+Distinct,25,Risk,18,8411,18,25,15,0,0
+Distinct,25,Risk,19,7621,12,25,8,0,0
+Distinct,25,Risk,20,7759,10,25,9,0,0
+Distinct,25,Risk,21,7754,2,25,1,0,0
+Distinct,25,Risk,22,6435,6,25,3,0,0
+Distinct,25,Risk,23,4828,4,25,3,0,0
+Distinct,25,Random audit,0,3716,4,25,1,0,0
+Distinct,25,Random audit,1,1995,8,25,7,0,0
+Distinct,25,Random audit,2,1735,27,25,23,0,2
+Distinct,25,Random audit,3,1669,4,25,4,0,0
+Distinct,25,Random audit,4,1122,17,25,16,0,0
+Distinct,25,Random audit,5,1309,0,25,0,0,0
+Distinct,25,Random audit,6,2260,6,25,4,0,0
+Distinct,25,Random audit,7,3867,0,25,0,0,0
+Distinct,25,Random audit,8,5084,4,25,4,0,0
+Distinct,25,Random audit,9,7926,1,25,1,0,0
+Distinct,25,Random audit,10,8302,6,25,5,0,0
+Distinct,25,Random audit,11,8307,10,25,8,0,0
+Distinct,25,Random audit,12,7675,8,25,5,0,0
+Distinct,25,Random audit,13,7758,8,25,7,0,0
+Distinct,25,Random audit,14,8508,10,25,8,0,0
+Distinct,25,Random audit,15,8567,12,25,10,0,0
+Distinct,25,Random audit,16,8626,8,25,7,0,1
+Distinct,25,Random audit,17,8256,16,25,15,0,0
+Distinct,25,Random audit,18,8411,18,25,15,0,0
+Distinct,25,Random audit,19,7621,12,25,8,0,0
+Distinct,25,Random audit,20,7759,10,25,9,0,0
+Distinct,25,Random audit,21,7754,2,25,1,0,0
+Distinct,25,Random audit,22,6435,6,25,3,0,0
+Distinct,25,Random audit,23,4828,4,25,3,0,0
+Distinct,25,Disagreement,0,3716,4,25,1,0,0
+Distinct,25,Disagreement,1,1995,8,25,7,0,0
+Distinct,25,Disagreement,2,1735,27,25,25,0,0
+Distinct,25,Disagreement,3,1669,4,25,4,0,0
+Distinct,25,Disagreement,4,1122,17,25,16,0,0
+Distinct,25,Disagreement,5,1309,0,25,0,0,0
+Distinct,25,Disagreement,6,2260,6,25,4,0,0
+Distinct,25,Disagreement,7,3867,0,25,0,0,0
+Distinct,25,Disagreement,8,5084,4,25,4,0,0
+Distinct,25,Disagreement,9,7926,1,25,1,0,0
+Distinct,25,Disagreement,10,8302,6,25,5,0,0
+Distinct,25,Disagreement,11,8307,10,25,8,0,0
+Distinct,25,Disagreement,12,7675,8,25,5,0,0
+Distinct,25,Disagreement,13,7758,8,25,7,0,0
+Distinct,25,Disagreement,14,8508,10,25,8,0,0
+Distinct,25,Disagreement,15,8567,12,25,10,0,0
+Distinct,25,Disagreement,16,8626,8,25,7,0,1
+Distinct,25,Disagreement,17,8256,16,25,15,0,0
+Distinct,25,Disagreement,18,8411,18,25,15,0,0
+Distinct,25,Disagreement,19,7621,12,25,8,0,0
+Distinct,25,Disagreement,20,7759,10,25,9,0,0
+Distinct,25,Disagreement,21,7754,2,25,1,0,0
+Distinct,25,Disagreement,22,6435,6,25,3,0,0
+Distinct,25,Disagreement,23,4828,4,25,3,0,0
+Distinct,50,Risk,0,3716,4,50,1,0,0
+Distinct,50,Risk,1,1995,8,50,7,0,0
+Distinct,50,Risk,2,1735,27,50,25,0,0
+Distinct,50,Risk,3,1669,4,50,4,0,0
+Distinct,50,Risk,4,1122,17,50,16,0,0
+Distinct,50,Risk,5,1309,0,50,0,0,0
+Distinct,50,Risk,6,2260,6,50,4,0,0
+Distinct,50,Risk,7,3867,0,50,0,0,0
+Distinct,50,Risk,8,5084,4,50,4,0,0
+Distinct,50,Risk,9,7926,1,50,1,0,0
+Distinct,50,Risk,10,8302,6,50,5,0,0
+Distinct,50,Risk,11,8307,10,50,8,0,0
+Distinct,50,Risk,12,7675,8,50,5,0,0
+Distinct,50,Risk,13,7758,8,50,7,0,0
+Distinct,50,Risk,14,8508,10,50,8,0,0
+Distinct,50,Risk,15,8567,12,50,10,0,0
+Distinct,50,Risk,16,8626,8,50,8,0,0
+Distinct,50,Risk,17,8256,16,50,15,0,0
+Distinct,50,Risk,18,8411,18,50,15,0,0
+Distinct,50,Risk,19,7621,12,50,8,0,0
+Distinct,50,Risk,20,7759,10,50,9,0,0
+Distinct,50,Risk,21,7754,2,50,1,0,0
+Distinct,50,Risk,22,6435,6,50,3,0,0
+Distinct,50,Risk,23,4828,4,50,3,0,0
+Distinct,50,Random audit,0,3716,4,50,1,0,0
+Distinct,50,Random audit,1,1995,8,50,7,0,0
+Distinct,50,Random audit,2,1735,27,50,25,0,0
+Distinct,50,Random audit,3,1669,4,50,4,0,0
+Distinct,50,Random audit,4,1122,17,50,16,0,0
+Distinct,50,Random audit,5,1309,0,50,0,0,0
+Distinct,50,Random audit,6,2260,6,50,4,0,0
+Distinct,50,Random audit,7,3867,0,50,0,0,0
+Distinct,50,Random audit,8,5084,4,50,4,0,0
+Distinct,50,Random audit,9,7926,1,50,1,0,0
+Distinct,50,Random audit,10,8302,6,50,5,0,0
+Distinct,50,Random audit,11,8307,10,50,8,0,0
+Distinct,50,Random audit,12,7675,8,50,5,0,0
+Distinct,50,Random audit,13,7758,8,50,7,0,0
+Distinct,50,Random audit,14,8508,10,50,8,0,0
+Distinct,50,Random audit,15,8567,12,50,10,0,0
+Distinct,50,Random audit,16,8626,8,50,8,0,0
+Distinct,50,Random audit,17,8256,16,50,15,0,0
+Distinct,50,Random audit,18,8411,18,50,15,0,0
+Distinct,50,Random audit,19,7621,12,50,8,0,0
+Distinct,50,Random audit,20,7759,10,50,9,0,0
+Distinct,50,Random audit,21,7754,2,50,1,0,0
+Distinct,50,Random audit,22,6435,6,50,3,0,0
+Distinct,50,Random audit,23,4828,4,50,3,0,0
+Distinct,50,Disagreement,0,3716,4,50,1,0,0
+Distinct,50,Disagreement,1,1995,8,50,7,0,0
+Distinct,50,Disagreement,2,1735,27,50,25,0,0
+Distinct,50,Disagreement,3,1669,4,50,4,0,0
+Distinct,50,Disagreement,4,1122,17,50,16,0,0
+Distinct,50,Disagreement,5,1309,0,50,0,0,0
+Distinct,50,Disagreement,6,2260,6,50,4,0,0
+Distinct,50,Disagreement,7,3867,0,50,0,0,0
+Distinct,50,Disagreement,8,5084,4,50,4,0,0
+Distinct,50,Disagreement,9,7926,1,50,1,0,0
+Distinct,50,Disagreement,10,8302,6,50,5,0,0
+Distinct,50,Disagreement,11,8307,10,50,8,0,0
+Distinct,50,Disagreement,12,7675,8,50,5,0,0
+Distinct,50,Disagreement,13,7758,8,50,7,0,0
+Distinct,50,Disagreement,14,8508,10,50,8,0,0
+Distinct,50,Disagreement,15,8567,12,50,10,0,0
+Distinct,50,Disagreement,16,8626,8,50,8,0,0
+Distinct,50,Disagreement,17,8256,16,50,15,0,0
+Distinct,50,Disagreement,18,8411,18,50,15,0,0
+Distinct,50,Disagreement,19,7621,12,50,9,1,0
+Distinct,50,Disagreement,20,7759,10,50,9,0,0
+Distinct,50,Disagreement,21,7754,2,50,2,1,0
+Distinct,50,Disagreement,22,6435,6,50,3,0,0
+Distinct,50,Disagreement,23,4828,4,50,3,0,0
+Frozen,10,Risk,0,3732,4,10,1,0,0
+Frozen,10,Risk,1,2003,8,10,5,0,0
+Frozen,10,Risk,2,1752,36,10,10,0,0
+Frozen,10,Risk,3,1671,4,10,4,0,0
+Frozen,10,Risk,4,1127,17,10,10,0,0
+Frozen,10,Risk,5,1309,0,10,0,0,0
+Frozen,10,Risk,6,2270,6,10,4,0,0
+Frozen,10,Risk,7,3875,0,10,0,0,0
+Frozen,10,Risk,8,5097,4,10,4,0,0
+Frozen,10,Risk,9,7960,1,10,1,0,0
+Frozen,10,Risk,10,8310,6,10,4,0,0
+Frozen,10,Risk,11,8339,10,10,8,0,0
+Frozen,10,Risk,12,7688,8,10,5,0,0
+Frozen,10,Risk,13,7780,8,10,7,0,0
+Frozen,10,Risk,14,8541,10,10,8,0,0
+Frozen,10,Risk,15,8625,12,10,9,0,0
+Frozen,10,Risk,16,8667,8,10,6,0,0
+Frozen,10,Risk,17,8284,17,10,10,0,0
+Frozen,10,Risk,18,8432,18,10,10,0,0
+Frozen,10,Risk,19,7655,12,10,8,0,0
+Frozen,10,Risk,20,7776,10,10,9,0,0
+Frozen,10,Risk,21,7808,2,10,1,0,0
+Frozen,10,Risk,22,6464,6,10,3,0,0
+Frozen,10,Risk,23,4856,4,10,3,0,0
+Frozen,10,Random audit,0,3732,4,10,1,0,0
+Frozen,10,Random audit,1,2003,8,10,4,0,1
+Frozen,10,Random audit,2,1752,36,10,9,0,1
+Frozen,10,Random audit,3,1671,4,10,4,0,0
+Frozen,10,Random audit,4,1127,17,10,9,0,1
+Frozen,10,Random audit,5,1309,0,10,0,0,0
+Frozen,10,Random audit,6,2270,6,10,4,0,0
+Frozen,10,Random audit,7,3875,0,10,0,0,0
+Frozen,10,Random audit,8,5097,4,10,4,0,0
+Frozen,10,Random audit,9,7960,1,10,1,0,0
+Frozen,10,Random audit,10,8310,6,10,4,0,0
+Frozen,10,Random audit,11,8339,10,10,7,0,1
+Frozen,10,Random audit,12,7688,8,10,5,0,0
+Frozen,10,Random audit,13,7780,8,10,7,0,0
+Frozen,10,Random audit,14,8541,10,10,8,0,0
+Frozen,10,Random audit,15,8625,12,10,9,0,0
+Frozen,10,Random audit,16,8667,8,10,6,0,0
+Frozen,10,Random audit,17,8284,17,10,9,0,1
+Frozen,10,Random audit,18,8432,18,10,9,0,1
+Frozen,10,Random audit,19,7655,12,10,8,0,0
+Frozen,10,Random audit,20,7776,10,10,9,0,0
+Frozen,10,Random audit,21,7808,2,10,1,0,0
+Frozen,10,Random audit,22,6464,6,10,3,0,0
+Frozen,10,Random audit,23,4856,4,10,3,0,0
+Frozen,10,Disagreement,0,3732,4,10,1,0,0
+Frozen,10,Disagreement,1,2003,8,10,5,0,0
+Frozen,10,Disagreement,2,1752,36,10,10,1,1
+Frozen,10,Disagreement,3,1671,4,10,4,0,0
+Frozen,10,Disagreement,4,1127,17,10,10,1,1
+Frozen,10,Disagreement,5,1309,0,10,0,0,0
+Frozen,10,Disagreement,6,2270,6,10,4,0,0
+Frozen,10,Disagreement,7,3875,0,10,0,0,0
+Frozen,10,Disagreement,8,5097,4,10,4,0,0
+Frozen,10,Disagreement,9,7960,1,10,1,0,0
+Frozen,10,Disagreement,10,8310,6,10,4,0,0
+Frozen,10,Disagreement,11,8339,10,10,8,0,0
+Frozen,10,Disagreement,12,7688,8,10,5,0,0
+Frozen,10,Disagreement,13,7780,8,10,7,0,0
+Frozen,10,Disagreement,14,8541,10,10,8,0,0
+Frozen,10,Disagreement,15,8625,12,10,9,0,0
+Frozen,10,Disagreement,16,8667,8,10,6,0,0
+Frozen,10,Disagreement,17,8284,17,10,10,0,0
+Frozen,10,Disagreement,18,8432,18,10,10,0,0
+Frozen,10,Disagreement,19,7655,12,10,8,0,0
+Frozen,10,Disagreement,20,7776,10,10,9,0,0
+Frozen,10,Disagreement,21,7808,2,10,1,0,0
+Frozen,10,Disagreement,22,6464,6,10,3,0,0
+Frozen,10,Disagreement,23,4856,4,10,3,0,0
+Frozen,25,Risk,0,3732,4,25,1,0,0
+Frozen,25,Risk,1,2003,8,25,7,0,0
+Frozen,25,Risk,2,1752,36,25,25,0,0
+Frozen,25,Risk,3,1671,4,25,4,0,0
+Frozen,25,Risk,4,1127,17,25,16,0,0
+Frozen,25,Risk,5,1309,0,25,0,0,0
+Frozen,25,Risk,6,2270,6,25,4,0,0
+Frozen,25,Risk,7,3875,0,25,0,0,0
+Frozen,25,Risk,8,5097,4,25,4,0,0
+Frozen,25,Risk,9,7960,1,25,1,0,0
+Frozen,25,Risk,10,8310,6,25,5,0,0
+Frozen,25,Risk,11,8339,10,25,8,0,0
+Frozen,25,Risk,12,7688,8,25,5,0,0
+Frozen,25,Risk,13,7780,8,25,7,0,0
+Frozen,25,Risk,14,8541,10,25,8,0,0
+Frozen,25,Risk,15,8625,12,25,10,0,0
+Frozen,25,Risk,16,8667,8,25,8,0,0
+Frozen,25,Risk,17,8284,17,25,16,0,0
+Frozen,25,Risk,18,8432,18,25,15,0,0
+Frozen,25,Risk,19,7655,12,25,8,0,0
+Frozen,25,Risk,20,7776,10,25,9,0,0
+Frozen,25,Risk,21,7808,2,25,1,0,0
+Frozen,25,Risk,22,6464,6,25,3,0,0
+Frozen,25,Risk,23,4856,4,25,3,0,0
+Frozen,25,Random audit,0,3732,4,25,1,0,0
+Frozen,25,Random audit,1,2003,8,25,7,0,0
+Frozen,25,Random audit,2,1752,36,25,23,0,2
+Frozen,25,Random audit,3,1671,4,25,4,0,0
+Frozen,25,Random audit,4,1127,17,25,16,0,0
+Frozen,25,Random audit,5,1309,0,25,0,0,0
+Frozen,25,Random audit,6,2270,6,25,4,0,0
+Frozen,25,Random audit,7,3875,0,25,0,0,0
+Frozen,25,Random audit,8,5097,4,25,4,0,0
+Frozen,25,Random audit,9,7960,1,25,1,0,0
+Frozen,25,Random audit,10,8310,6,25,5,0,0
+Frozen,25,Random audit,11,8339,10,25,8,0,0
+Frozen,25,Random audit,12,7688,8,25,5,0,0
+Frozen,25,Random audit,13,7780,8,25,7,0,0
+Frozen,25,Random audit,14,8541,10,25,8,0,0
+Frozen,25,Random audit,15,8625,12,25,10,0,0
+Frozen,25,Random audit,16,8667,8,25,8,0,0
+Frozen,25,Random audit,17,8284,17,25,16,0,0
+Frozen,25,Random audit,18,8432,18,25,15,0,0
+Frozen,25,Random audit,19,7655,12,25,8,0,0
+Frozen,25,Random audit,20,7776,10,25,9,0,0
+Frozen,25,Random audit,21,7808,2,25,1,0,0
+Frozen,25,Random audit,22,6464,6,25,3,0,0
+Frozen,25,Random audit,23,4856,4,25,3,0,0
+Frozen,25,Disagreement,0,3732,4,25,1,0,0
+Frozen,25,Disagreement,1,2003,8,25,7,0,0
+Frozen,25,Disagreement,2,1752,36,25,25,2,2
+Frozen,25,Disagreement,3,1671,4,25,4,0,0
+Frozen,25,Disagreement,4,1127,17,25,16,0,0
+Frozen,25,Disagreement,5,1309,0,25,0,0,0
+Frozen,25,Disagreement,6,2270,6,25,4,0,0
+Frozen,25,Disagreement,7,3875,0,25,0,0,0
+Frozen,25,Disagreement,8,5097,4,25,4,0,0
+Frozen,25,Disagreement,9,7960,1,25,1,0,0
+Frozen,25,Disagreement,10,8310,6,25,5,0,0
+Frozen,25,Disagreement,11,8339,10,25,8,0,0
+Frozen,25,Disagreement,12,7688,8,25,5,0,0
+Frozen,25,Disagreement,13,7780,8,25,7,0,0
+Frozen,25,Disagreement,14,8541,10,25,8,0,0
+Frozen,25,Disagreement,15,8625,12,25,10,0,0
+Frozen,25,Disagreement,16,8667,8,25,8,0,0
+Frozen,25,Disagreement,17,8284,17,25,16,0,0
+Frozen,25,Disagreement,18,8432,18,25,15,0,0
+Frozen,25,Disagreement,19,7655,12,25,8,0,0
+Frozen,25,Disagreement,20,7776,10,25,9,0,0
+Frozen,25,Disagreement,21,7808,2,25,1,0,0
+Frozen,25,Disagreement,22,6464,6,25,3,0,0
+Frozen,25,Disagreement,23,4856,4,25,3,0,0
+Frozen,50,Risk,0,3732,4,50,1,0,0
+Frozen,50,Risk,1,2003,8,50,7,0,0
+Frozen,50,Risk,2,1752,36,50,34,0,0
+Frozen,50,Risk,3,1671,4,50,4,0,0
+Frozen,50,Risk,4,1127,17,50,16,0,0
+Frozen,50,Risk,5,1309,0,50,0,0,0
+Frozen,50,Risk,6,2270,6,50,4,0,0
+Frozen,50,Risk,7,3875,0,50,0,0,0
+Frozen,50,Risk,8,5097,4,50,4,0,0
+Frozen,50,Risk,9,7960,1,50,1,0,0
+Frozen,50,Risk,10,8310,6,50,5,0,0
+Frozen,50,Risk,11,8339,10,50,8,0,0
+Frozen,50,Risk,12,7688,8,50,5,0,0
+Frozen,50,Risk,13,7780,8,50,7,0,0
+Frozen,50,Risk,14,8541,10,50,8,0,0
+Frozen,50,Risk,15,8625,12,50,10,0,0
+Frozen,50,Risk,16,8667,8,50,8,0,0
+Frozen,50,Risk,17,8284,17,50,16,0,0
+Frozen,50,Risk,18,8432,18,50,15,0,0
+Frozen,50,Risk,19,7655,12,50,8,0,0
+Frozen,50,Risk,20,7776,10,50,9,0,0
+Frozen,50,Risk,21,7808,2,50,1,0,0
+Frozen,50,Risk,22,6464,6,50,3,0,0
+Frozen,50,Risk,23,4856,4,50,3,0,0
+Frozen,50,Random audit,0,3732,4,50,1,0,0
+Frozen,50,Random audit,1,2003,8,50,7,0,0
+Frozen,50,Random audit,2,1752,36,50,34,0,0
+Frozen,50,Random audit,3,1671,4,50,4,0,0
+Frozen,50,Random audit,4,1127,17,50,16,0,0
+Frozen,50,Random audit,5,1309,0,50,0,0,0
+Frozen,50,Random audit,6,2270,6,50,4,0,0
+Frozen,50,Random audit,7,3875,0,50,0,0,0
+Frozen,50,Random audit,8,5097,4,50,4,0,0
+Frozen,50,Random audit,9,7960,1,50,1,0,0
+Frozen,50,Random audit,10,8310,6,50,5,0,0
+Frozen,50,Random audit,11,8339,10,50,8,0,0
+Frozen,50,Random audit,12,7688,8,50,5,0,0
+Frozen,50,Random audit,13,7780,8,50,7,0,0
+Frozen,50,Random audit,14,8541,10,50,8,0,0
+Frozen,50,Random audit,15,8625,12,50,10,0,0
+Frozen,50,Random audit,16,8667,8,50,8,0,0
+Frozen,50,Random audit,17,8284,17,50,16,0,0
+Frozen,50,Random audit,18,8432,18,50,15,0,0
+Frozen,50,Random audit,19,7655,12,50,8,0,0
+Frozen,50,Random audit,20,7776,10,50,9,0,0
+Frozen,50,Random audit,21,7808,2,50,1,0,0
+Frozen,50,Random audit,22,6464,6,50,3,0,0
+Frozen,50,Random audit,23,4856,4,50,3,0,0
+Frozen,50,Disagreement,0,3732,4,50,1,0,0
+Frozen,50,Disagreement,1,2003,8,50,8,1,0
+Frozen,50,Disagreement,2,1752,36,50,34,0,0
+Frozen,50,Disagreement,3,1671,4,50,4,0,0
+Frozen,50,Disagreement,4,1127,17,50,16,0,0
+Frozen,50,Disagreement,5,1309,0,50,0,0,0
+Frozen,50,Disagreement,6,2270,6,50,4,0,0
+Frozen,50,Disagreement,7,3875,0,50,0,0,0
+Frozen,50,Disagreement,8,5097,4,50,4,0,0
+Frozen,50,Disagreement,9,7960,1,50,1,0,0
+Frozen,50,Disagreement,10,8310,6,50,5,0,0
+Frozen,50,Disagreement,11,8339,10,50,8,0,0
+Frozen,50,Disagreement,12,7688,8,50,5,0,0
+Frozen,50,Disagreement,13,7780,8,50,7,0,0
+Frozen,50,Disagreement,14,8541,10,50,8,0,0
+Frozen,50,Disagreement,15,8625,12,50,10,0,0
+Frozen,50,Disagreement,16,8667,8,50,8,0,0
+Frozen,50,Disagreement,17,8284,17,50,16,0,0
+Frozen,50,Disagreement,18,8432,18,50,15,0,0
+Frozen,50,Disagreement,19,7655,12,50,9,1,0
+Frozen,50,Disagreement,20,7776,10,50,9,0,0
+Frozen,50,Disagreement,21,7808,2,50,2,1,0
+Frozen,50,Disagreement,22,6464,6,50,3,0,0
+Frozen,50,Disagreement,23,4856,4,50,3,0,0
